@@ -1,37 +1,111 @@
-## Krishna Sawale — Personal Website
+<h1 align="center">Hi 👋, I'm Krishna Sawale (Krixs)</h1>
+<h3 align="center">Senior React-Native Engineer | Mobile Architect | AI/ML Integrations</h3>
 
-Static portfolio site highlighting Krishna Sawale’s React Native leadership, product experience, and contact channels. The build lives in `docs/` for GitHub Pages hosting and features motion design, responsive layout, and LinkedIn badge integration.
+---
 
-## Tech Stack
+### 🔗 Connect With Me
+<p align="left">
+  <a href="https://www.linkedin.com/in/krishna-s-bb1417175/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+  </a>
+  <a href="mailto:ksawale62@gmail.com">
+    <img src="https://www.svgrepo.com/show/223047/email.svg" height="40"/>
+  </a>
+  <a href="https://github.com/krixs3112" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="40"/>
+  </a>
+</p>
 
-- **[HTML/CSS](https://developer.mozilla.org/en-US/docs/Web/HTML)** for structure and styling
-- **Vanilla JavaScript** for scroll-triggered animations and accessibility enhancements
-- **GitHub Pages** deployment via the `docs/` directory
+📧 **Email:** ksawale62@gmail.com  
+📱 **Phone:** +91 78028 77996  
 
-## Project Structure
+---
 
-```text
-docs/
-  index.html        # Main portfolio page
-  ks-logo.svg       # Personal monogram logo
-  icons/            # Section iconography
-README.md           # Project overview and contribution guide
-```
+## 🚀 About Me
 
-## Local Development
+I’m a **Senior React-Native Engineer** with 5+ years of experience building scalable, high-performance mobile apps.  
+Specialized in **React Native, AI/ML mobile systems, VisionCamera, face detection/tracking, JSI modules, and offline-first apps**.
 
-1. Clone the repository and move into the project folder.
-2. Open `docs/index.html` in a browser (e.g., using the Live Server extension) to preview changes.
-3. Edit HTML/CSS/JS directly in `docs/`. No additional build tooling is required.
+---
 
-## Deployment
+## 🛠 Tech Stack
 
-- Pushes to `main` serve `docs/` through GitHub Pages.
-- After changes, verify `docs/index.html` locally, commit, and `git push`. GitHub Pages updates automatically.
+### **Mobile & Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react" height="50" />
+  <img src="https://skillicons.dev/icons?i=reactnative" height="50" />
+  <img src="https://skillicons.dev/icons?i=redux" height="50" />
+  <img src="https://skillicons.dev/icons?i=ts" height="50" />
+  <img src="https://skillicons.dev/icons?i=js" height="50" />
+  <img src="https://skillicons.dev/icons?i=ios" height="50" />
+  <img src="https://skillicons.dev/icons?i=android" height="50" />
+</p>
 
-## Contributing & Maintenance
+### **AI / Machine Learning**
+<p>
+  <img src="https://www.svgrepo.com/show/306500/artificial-intelligence-ai.svg" height="50" />
+  <img src="https://www.svgrepo.com/show/473611/camera.svg" height="50" />
+  <img src="https://www.svgrepo.com/show/470090/cpu.svg" height="50" />
+</p>
 
-- Keep animations performant and respect `prefers-reduced-motion`.
-- Ensure new sections remain keyboard accessible and responsive across breakpoints.
-- Update meta tags (`title`, `description`) if positioning or branding shifts.
-- When replacing assets, optimize SVG/PNG sizes for fast loads.
+### **Backend & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" height="50" />
+  <img src="https://skillicons.dev/icons?i=firebase" height="50" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="50" />
+</p>
+
+### **Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode" height="50" />
+  <img src="https://skillicons.dev/icons?i=git" height="50" />
+  <img src="https://skillicons.dev/icons?i=postman" height="50" />
+  <img src="https://skillicons.dev/icons?i=figma" height="50" />
+</p>
+
+---
+
+## 🔥 Featured Projects
+
+### 📌 **react-native-ai-kit**
+A custom AI + Vision toolkit for face detection, object cropping, and tracking.  
+**Tech:** TypeScript, VisionCamera, JSI Modules  
+🔗 *Public Repo on GitHub*
+
+---
+
+### 📌 **Developer Portfolio**
+A modern animated portfolio website.  
+🔗 https://krixs3112.github.io
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=krixs3112&show_icons=true&theme=radical" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krixs3112&layout=compact&theme=radical" height="170" />
+</p>
+
+---
+
+## 🚀 What I'm Working On
+- Building **React Native AI Kit** (npm-ready library)  
+- Advanced **Face Recognition Attendance System**  
+- Full **Offline POS SaaS system**  
+- Expanding open-source contributions  
+
+---
+
+## 🤝 Open for Collaboration
+If you're building anything related to:  
+✔ Mobile AI/ML  
+✔ VisionCamera  
+✔ React Native Apps  
+✔ Offline-First Systems  
+
+Feel free to connect — I love working on impactful products.
+
+---
+
+### ⭐ If you like my work, consider giving my repositories a star!
