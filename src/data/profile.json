@@ -176,6 +176,7 @@
       "description": "School attendance system that uses face detection to record attendance for teachers and students in government schools.",
       "role": "Sole developer. Built it single-handedly at Okulr.",
       "tech": [
+        "React Native",
         "Face detection"
       ],
       "challenges": [],
