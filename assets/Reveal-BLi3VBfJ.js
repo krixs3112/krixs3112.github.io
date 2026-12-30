@@ -1,1 +1,0 @@
-import{r,st as t}from"./index-Dw3-fnIg.js";var n=t(),e=({children:t,className:e=`card`})=>n.jsx(r.div,{className:e,initial:{opacity:0,y:18},whileInView:{opacity:1,y:0},viewport:{once:!0,amount:.15},transition:{type:`spring`,stiffness:200,damping:24},children:t}),i=({items:r})=>n.jsx(`ul`,{className:`chips`,children:r.map(r=>n.jsx(`li`,{children:r},r))});export{e as n,i as t};
