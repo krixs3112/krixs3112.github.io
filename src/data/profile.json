@@ -21,7 +21,9 @@
     "JSI modules",
     "Offline-first apps",
     "BLE and IoT",
-    "Real-time communication"
+    "Real-time communication",
+    "Server-driven UI",
+    "OTA updates"
   ],
   "education": {
     "school": "Veer Narmad South Gujarat University, Surat",
@@ -34,14 +36,15 @@
   "experience": [
     {
       "company": "BoloIndia Media Networks",
-      "role": "Senior Software Engineer",
+      "role": "Senior Software Engineer · Lead Developer",
       "dates": "Sep 2026 – Present",
       "place": "Bengaluru",
-      "summary": "Building BoloIndia, an Indian social media app for sharing posts and videos and connecting with communities in the user's own language.",
+      "summary": "Lead developer of BoloIndia, an Indian social media app that began within Okulr and was later set up as a separate company.",
       "points": [
-        "Built the BoloIndia app, available on Google Play and the App Store.",
+        "Handled everything single-handedly in the early days, and now lead its development.",
         "The app offers 13 language options, including Hindi, Kannada, Tamil, Telugu and Bengali.",
-        "It combines a social feed with long-form video (Longs, up to 120 minutes) and short video (Minis, about 2 minutes)."
+        "It combines a social feed with long-form video (Longs, up to 120 minutes) and short video (Minis, about 2 minutes).",
+        "Available on Google Play and the App Store."
       ],
       "links": [
         {
@@ -60,11 +63,14 @@
     },
     {
       "company": "Okulr Techminds",
-      "role": "Senior Software Engineer",
+      "role": "Senior Software Engineer · Lead Developer",
       "dates": "Dec 2025 – Present",
       "place": "Bengaluru",
-      "summary": "",
-      "points": [],
+      "summary": "Lead developer at Okulr, the parent company from which BoloIndia was later spun out.",
+      "points": [
+        "Built FaceSense single-handedly: a face detection attendance system for teachers and students in government schools.",
+        "Was the only developer in the early days, taking care of everything."
+      ],
       "links": []
     },
     {
@@ -134,7 +140,7 @@
       "industry": "Social media",
       "color": "#1f3a93",
       "description": "Indian social media app where people share their thoughts, discover stories and join communities in their own language.",
-      "role": "Senior Software Engineer. Built the app.",
+      "role": "Lead Developer. In the early days, the only developer.",
       "tech": [
         "iOS",
         "Android"
@@ -162,6 +168,25 @@
           "url": "https://www.boloindia.com/"
         }
       ]
+    },
+    {
+      "name": "FaceSense",
+      "industry": "Education",
+      "color": "#0fa3a3",
+      "description": "School attendance system that uses face detection to record attendance for teachers and students in government schools.",
+      "role": "Sole developer. Built it single-handedly at Okulr.",
+      "tech": [
+        "Face detection"
+      ],
+      "challenges": [],
+      "features": [
+        "Face detection attendance",
+        "Teacher attendance",
+        "Student attendance"
+      ],
+      "github": "",
+      "live": "",
+      "links": []
     },
     {
       "name": "Atlantis Dubai Hospitality",
@@ -308,7 +333,10 @@
         "Redux",
         "Redux-Saga",
         "React Query",
-        "Performance"
+        "Performance",
+        "Expo",
+        "Server-driven UI",
+        "OTA updates"
       ]
     },
     {
@@ -344,7 +372,9 @@
         "Swift",
         "Kotlin",
         "JSI Modules",
-        "VisionCamera"
+        "VisionCamera",
+        "Fabric",
+        "TurboModules"
       ]
     },
     {
@@ -355,11 +385,26 @@
       ]
     },
     {
+      "group": "Testing & Monitoring",
+      "items": [
+        "Jest",
+        "React Native Testing Library",
+        "Detox",
+        "Maestro",
+        "Sentry",
+        "Crash reporting"
+      ]
+    },
+    {
       "group": "DevOps & Deployment",
       "items": [
         "Git",
         "App Store releases",
-        "Play Store releases"
+        "Play Store releases",
+        "CI/CD",
+        "Fastlane",
+        "EAS",
+        "GitHub Actions"
       ]
     },
     {
