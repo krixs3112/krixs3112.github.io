@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 const p = JSON.parse(readFileSync("src/data/profile.json", "utf8"));
 const e = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-writeFileSync("public/resume.html", `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(p.name)} – Resume</title><style>
+writeFileSync("public/resume.html", `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(p.name)} – Resume</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><style>
 body{font:14px/1.5 system-ui,sans-serif;max-width:760px;margin:32px auto;padding:0 20px;color:#16181d;background:#fff}h1{margin:0}h2{font-size:15px;border-bottom:1px solid #ccc;padding-bottom:4px;margin-top:26px;text-transform:uppercase;letter-spacing:.06em}h3{margin:14px 0 0;font-size:15px}small{color:#555}ul{margin:4px 0;padding-left:18px}button{font:inherit;padding:8px 16px;border-radius:8px;border:0;background:#0a6cff;color:#fff;cursor:pointer}@media print{.no-print{display:none}body{margin:0}h3{break-after:avoid}}</style></head><body>
 <p class="no-print"><button onclick="print()">Save as PDF</button> <a href="./">Back to portfolio</a></p>
 <h1>${e(p.name)}</h1><div>${e(p.title)} · ${e(p.location)}</div><div><span id="mail"></span>${e(p.phone)} · <a href="https://github.com/${e(p.github)}">github.com/${e(p.github)}</a> · <a href="${e(p.linkedin)}">LinkedIn</a></div>
