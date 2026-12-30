@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { profile, type Project } from "../data";
-import { Reveal, Chips } from "./Reveal";
+import { Reveal, Chips, Links } from "./Reveal";
 
 const TBA = <p className="muted tba">Details to be added.</p>;
 
@@ -37,7 +37,8 @@ function ProjectDetails({ p, onBack }: { p: Project; onBack: () => void }) {
       <Reveal><h4>Key features</h4><ul>{p.features.map((f) => <li key={f}>{f}</li>)}</ul></Reveal>
       <Reveal><h4>Engineering challenges</h4>{p.challenges.length ? <ul>{p.challenges.map((f) => <li key={f}>{f}</li>)}</ul> : TBA}</Reveal>
       <Reveal><h4>Screenshots and links</h4>
-        {!p.github && !p.live && <p className="muted tba">No screenshots or public links added yet.</p>}
+        {!p.github && !p.live && !p.links.length && <p className="muted tba">No screenshots or public links added yet.</p>}
+        <Links items={p.links} />
         {p.github && <a className="btn" href={p.github} target="_blank" rel="noreferrer">View on GitHub</a>}
         {p.live && <a className="btn" href={p.live} target="_blank" rel="noreferrer">Open live app</a>}
       </Reveal>

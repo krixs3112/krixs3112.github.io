@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { profile } from "../data";
-import { Reveal } from "./Reveal";
+import { Reveal, Links } from "./Reveal";
 
 export default function Experience() {
-  const [open, setOpen] = useState<string>(profile.experience[2].company);
+  const [open, setOpen] = useState<string>(profile.experience[0].company);
   return (
     <div className="timeline">
       {profile.experience.map((x) => (
@@ -17,6 +17,7 @@ export default function Experience() {
               <motion.div className="fold" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}>
                 {x.summary ? <p>{x.summary}</p> : <p className="muted tba">Responsibilities and highlights to be added.</p>}
                 <ul>{x.points.map((t) => <li key={t}>{t}</li>)}</ul>
+                <Links items={x.links} />
               </motion.div>
             )}
           </AnimatePresence>
