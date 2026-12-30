@@ -160,3 +160,8 @@ form [aria-invalid=true]{border-color:#ff5c6c}form em{color:#ff5c6c;font-style:n
 .bare .dock{display:none}
 .calm *,.calm *::before{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+
+/* Behave like a native app: dragging or swiping never highlights content. Form fields stay selectable. */
+.device,.switch,.float,.intro nav,.cta{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.device img,.device a{-webkit-user-drag:none}
+.device input,.device textarea{-webkit-user-select:text;user-select:text}
