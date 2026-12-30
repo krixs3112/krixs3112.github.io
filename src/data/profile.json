@@ -1,0 +1,46 @@
+{
+  "site": "https://krixs3112.github.io/",
+  "name": "Krishna Sawale",
+  "title": "Senior React Native Engineer",
+  "positioning": "Senior React Native Engineer | Mobile Product Builder | iOS & Android Specialist",
+  "years": "6+",
+  "location": "Bengaluru, India",
+  "phone": "+91 7802877996",
+  "github": "krixs3112",
+  "linkedin": "https://in.linkedin.com/in/krishna-s-bb1417175",
+  "availability": "Open to senior React Native roles, product engineering squads, and consulting engagements worldwide.",
+  "intro": "I architect, build, and ship React Native products that hold up under traction, from premium hospitality flows and streaming platforms to IoT and fintech ecosystems.",
+  "philosophy": "Great mobile products are not defined by features alone, but by how they behave in real-world conditions: patchy connectivity, limited devices and users whose trust matters.",
+  "focus": ["AI engineering and AI integrations in mobile apps", "Face recognition and on-device vision", "Performance and reliability on the New Architecture"],
+  "interests": ["VisionCamera", "JSI modules", "Offline-first apps", "BLE and IoT", "Real-time communication"],
+  "education": { "school": "Veer Narmad South Gujarat University, Surat", "degree": "Bachelor of Computer Application (BCA)", "dates": "2016 – 2019" },
+  "certifications": ["AI Pair Programming with GitHub Copilot"],
+  "experience": [
+    { "company": "BoloIndia Media Networks", "role": "Senior Software Engineer", "dates": "Sep 2026 – Present", "place": "Bengaluru", "summary": "", "points": [] },
+    { "company": "Okulr Techminds", "role": "Senior Software Engineer", "dates": "Dec 2025 – Present", "place": "Bengaluru", "summary": "", "points": [] },
+    { "company": "FoodZapp", "role": "Software Engineer", "dates": "Oct 2024 – Aug 2025", "place": "Dubai, UAE", "summary": "Scaling a remote-first food delivery marketplace with live rider tracking, loyalty loops, and analytics that unlock repeat orders.", "points": ["Rolled out Socket.io orchestration and geofencing for full transparency on deliveries.", "Built experimentation pipelines and dashboards boosting repeat orders by 18%."] },
+    { "company": "Mobile Programming LLC", "role": "Software Developer", "dates": "Jul 2023 – Sep 2024", "place": "Bengaluru", "summary": "Consulted across hospitality, property, and fintech squads translating enterprise requirements into resilient mobile suites.", "points": ["Delivered property and financial management apps with secure auth and payments.", "Mentored five engineers, preserving velocity with robust Redux-Saga patterns."] },
+    { "company": "Trippr.", "role": "React Native Developer", "dates": "Nov 2021 – Jul 2023", "place": "", "summary": "Helmed the mobile roadmap for luxury hospitality brands including Atlantis Dubai and Raffles worldwide.", "points": ["Built immersive guest experiences with smart-room controls and concierge flows.", "Scaled a shared design system and Redux state graph for multi-brand rollouts."] },
+    { "company": "PingDR.in", "role": "React Native Developer", "dates": "Nov 2020 – Nov 2021", "place": "Ahmedabad", "summary": "Enabled social commerce live streaming and interactive community experiences for a fast-moving startup.", "points": ["Integrated Agora.io streaming with playful motion design to drive engagement.", "Raised release quality to 99% crash-free sessions via analytics and QA automation."] },
+    { "company": "Webiots Technologies", "role": "React Native Developer", "dates": "May 2019 – Nov 2020", "place": "Surat", "summary": "Delivered IoT-driven retail experiences and enterprise apps stitched together with reliable BLE and Redux-Saga orchestration.", "points": ["Built BLE-powered device modules that synced hardware seamlessly.", "Launched Android & iOS apps with <0.5% crash rates across six releases."] }
+  ],
+  "projects": [
+    { "name": "Atlantis Dubai Hospitality", "industry": "Hospitality", "color": "#0a84ff", "description": "Luxury guest mobile suite with in-room dining, door lock integrations, and passport scanning flows.", "role": "", "tech": ["React Native", "Smart-room IoT"], "challenges": [], "features": ["In-room dining", "Door lock integrations", "Passport scanning"], "github": "", "live": "" },
+    { "name": "Raffles Hotel Experience", "industry": "Hospitality", "color": "#bf5af2", "description": "Service requests, concierge chat, and personalization at scale with handcrafted UI and automation.", "role": "", "tech": ["React Native", "Redux", "Design system"], "challenges": [], "features": ["Service requests", "Concierge chat", "Personalization"], "github": "", "live": "" },
+    { "name": "Asenta Property Management", "industry": "Property", "color": "#30d158", "description": "Secure dashboards for owners to manage listings, bookings, and analytics in real time.", "role": "", "tech": ["React Native", "REST APIs", "Analytics"], "challenges": [], "features": ["Listings", "Bookings", "Real-time analytics"], "github": "", "live": "" },
+    { "name": "MoneySync Financial", "industry": "Fintech", "color": "#ff9f0a", "description": "Finance companion for pharmacies handling sales, payments, and reporting across teams.", "role": "", "tech": ["Payments", "Real-time dashboards", "HIPAA-aligned"], "challenges": [], "features": ["Sales", "Payments", "Team reporting"], "github": "", "live": "" },
+    { "name": "HealthSafe Healthcare", "industry": "Healthcare", "color": "#ff375f", "description": "Digital healthcare platform blending appointment scheduling, teleconsultations, and treatment tracking.", "role": "", "tech": ["React Native", "Zoom SDK"], "challenges": [], "features": ["Appointment scheduling", "Teleconsultations", "Treatment tracking"], "github": "", "live": "" },
+    { "name": "react-native-ai-kit", "industry": "AI & Vision tooling", "color": "#64d2ff", "description": "A custom AI and vision toolkit for face detection, object cropping, and tracking.", "role": "", "tech": ["TypeScript", "VisionCamera", "JSI Modules"], "challenges": [], "features": ["Face detection", "Object cropping", "Tracking"], "github": "", "live": "" }
+  ],
+  "skills": [
+    { "group": "Mobile Development", "items": ["iOS", "Android", "Xcode", "Android SDK", "App Store", "Play Console"] },
+    { "group": "React Native", "items": ["React Native CLI", "New Architecture", "Redux", "Redux-Saga", "React Query", "Performance"] },
+    { "group": "Frontend Development", "items": ["React", "TypeScript", "JavaScript"] },
+    { "group": "Backend & APIs", "items": ["REST APIs", "Node.js", "Firebase"] },
+    { "group": "Real-time Communication", "items": ["WebSockets", "Socket.io", "WebRTC", "Agora.io", "Zoom SDK"] },
+    { "group": "Native Integrations", "items": ["BLE", "Swift", "Kotlin", "JSI Modules", "VisionCamera"] },
+    { "group": "Databases", "items": ["SQLite", "Firebase"] },
+    { "group": "DevOps & Deployment", "items": ["Git", "App Store releases", "Play Store releases"] },
+    { "group": "AI & Machine Learning", "items": ["Facial Recognition", "Face detection", "AI integrations", "GitHub Copilot"] }
+  ]
+}
