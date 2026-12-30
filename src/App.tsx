@@ -3,13 +3,14 @@ import { AnimatePresence, MotionConfig, motion, useMotionValue, useSpring } from
 import { profile, type OS, type AppId } from "./data";
 import { Phone, type Nav } from "./components/Phone";
 import type { Settings } from "./components/Panels";
+import { deviceOS, isMobileDevice, isPhone } from "./data/device";
 import { APP_IDS } from "./components/apps-meta";
 
 const BARE = "(max-width: 760px)";
 const SECTIONS: [string, AppId][] = [["About", "about"], ["Experience", "experience"], ["Projects", "projects"], ["Skills", "skills"], ["Contact", "contact"]];
 
 function useViewport() {
-  const read = () => ({ bare: matchMedia(BARE).matches, w: innerWidth, h: innerHeight });
+  const read = () => ({ bare: isPhone || matchMedia(BARE).matches, w: innerWidth, h: innerHeight });
   const [v, set] = useState(read);
   useEffect(() => { const f = () => set(read()); addEventListener("resize", f); return () => removeEventListener("resize", f); }, []);
   return v;
@@ -21,7 +22,7 @@ const fromHash = (): Nav => {
 };
 
 export default function App() {
-  const [os, setOs] = useState<OS>(() => (/android/i.test(navigator.userAgent) ? "android" : "ios"));
+  const [os, setOs] = useState<OS>(deviceOS);
   const [nav, setNav] = useState<Nav>(fromHash);
   const [settings, setSettings] = useState<Settings>({ light: false, calm: false, wall: 0, bright: 100 });
   const [booting, setBooting] = useState(true);
@@ -42,7 +43,8 @@ export default function App() {
   }, []);
 
   const phone = <Phone os={os} framed={!bare} nav={nav} go={go} onSwitch={toggle} settings={settings} set={set} />;
-  const switcher = (
+  // Only desktop visitors get to choose; phones and tablets show their own OS.
+  const switcher = !isMobileDevice && (
     <div className="switch" role="group" aria-label="Choose operating system">
       {(["ios", "android"] as OS[]).map((o) => (
         <button key={o} aria-pressed={os === o} onClick={() => setOs(o)}>

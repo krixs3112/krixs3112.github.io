@@ -150,7 +150,8 @@ form [aria-invalid=true]{border-color:#ff5c6c}form em{color:#ff5c6c;font-style:n
 .mobile{height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
 .mobile>.switch{align-self:center;margin:8px 0 4px;flex:none}
 .bare{flex:1;min-height:0;--top:36px;--bottom:calc(66px + env(safe-area-inset-bottom))}
-.bare .screen{border-radius:26px 26px 0 0;touch-action:pan-y}
+.bare .screen{touch-action:pan-y;border-radius:0}
+.switch+.bare .screen{border-radius:26px 26px 0 0}
 .tabs{position:absolute;inset:auto 0 0;height:var(--bottom);z-index:20;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px env(safe-area-inset-bottom);background:var(--card)}
 .tabs button{display:grid;justify-items:center;align-content:center;gap:2px;font-size:10.5px;color:var(--dim)}
 .tabs i{display:grid;place-items:center;width:54px;height:28px;border-radius:99px}

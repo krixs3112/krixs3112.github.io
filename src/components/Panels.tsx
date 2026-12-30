@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Sun, Moon, Lock, Smartphone, Image, Zap, Download, X } from "lucide-react";
 import { profile, type OS, type AppId } from "../data";
+import { isMobileDevice } from "../data/device";
 
 export type Settings = { light: boolean; calm: boolean; wall: number; bright: number };
 
@@ -35,7 +36,7 @@ export function ControlCenter({ os, settings, set, onSwitch, onLock, onClose }: 
     { label: settings.light ? "Light" : "Dark", icon: settings.light ? Sun : Moon, on: !settings.light, run: () => set({ light: !settings.light }) },
     { label: "Less motion", icon: Zap, on: settings.calm, run: () => set({ calm: !settings.calm }) },
     { label: "Wallpaper", icon: Image, on: false, run: () => set({ wall: (settings.wall + 1) % 3 }) },
-    { label: os === "ios" ? "Android" : "iOS", icon: Smartphone, on: false, run: onSwitch },
+    ...(isMobileDevice ? [] : [{ label: os === "ios" ? "Android" : "iOS", icon: Smartphone, on: false, run: onSwitch }]),
     { label: "Lock", icon: Lock, on: false, run: onLock },
     { label: "Resume", icon: Download, on: false, run: () => window.open("./resume.html", "_blank", "noopener") },
   ];
